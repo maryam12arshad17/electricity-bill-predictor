@@ -1,0 +1,6 @@
+{
+  "name": "Electricity Bill Predictor",
+  "description": "Predict monthly electricity usage and bills, inspect appliance breakdowns, explore seasonal trends, and simulate AC hour savings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
